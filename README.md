@@ -13,6 +13,7 @@
 | [0509-fibonacci-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0509-fibonacci-number) |
 | [1185-day-of-the-week](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -46,6 +47,7 @@
 | [0054-spiral-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0867-transpose-matrix) |
+| [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
