@@ -21,6 +21,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2235-add-two-integers) |
+| [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Array
@@ -157,4 +158,17 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
+| [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
