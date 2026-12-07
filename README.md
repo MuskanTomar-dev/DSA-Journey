@@ -19,6 +19,7 @@
 | [0035-search-insert-position](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
@@ -67,9 +68,14 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0217-contains-duplicate) |
 ## Matrix
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0867-transpose-matrix) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
