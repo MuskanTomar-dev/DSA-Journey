@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0507-perfect-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0509-fibonacci-number) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0704-binary-search) |
 ## Sorting
 |  |
@@ -100,4 +102,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
