@@ -9,6 +9,7 @@
 | [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0326-power-of-three) |
@@ -70,6 +71,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0509-fibonacci-number) |
@@ -146,6 +148,7 @@
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0461-hamming-distance) |
 ## Divide and Conquer
