@@ -20,6 +20,7 @@
 | [0728-self-dividing-numbers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0728-self-dividing-numbers) |
 | [1185-day-of-the-week](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2235-add-two-integers) |
 | [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
