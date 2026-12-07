@@ -21,6 +21,7 @@
 | [0728-self-dividing-numbers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0728-self-dividing-numbers) |
 | [1185-day-of-the-week](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2235-add-two-integers) |
@@ -151,6 +152,7 @@
 | [0231-power-of-two](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0461-hamming-distance) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
 |  |
 | ------- |
