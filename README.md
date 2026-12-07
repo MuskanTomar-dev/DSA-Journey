@@ -127,4 +127,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0461-hamming-distance](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0461-hamming-distance) |
 <!---LeetCode Topics End-->
