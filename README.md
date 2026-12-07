@@ -9,6 +9,7 @@
 | [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
@@ -151,4 +153,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0202-happy-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
