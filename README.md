@@ -15,6 +15,7 @@
 | [0441-arranging-coins](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0509-fibonacci-number) |
+| [0728-self-dividing-numbers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0728-self-dividing-numbers) |
 | [1185-day-of-the-week](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1185-day-of-the-week) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
