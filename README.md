@@ -130,5 +130,10 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0461-hamming-distance) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
