@@ -25,6 +25,7 @@
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -165,6 +166,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2427-number-of-common-factors) |
 ## Enumeration
 |  |
