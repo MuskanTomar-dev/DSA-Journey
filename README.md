@@ -15,6 +15,7 @@
 ## Array
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## String
 |  |
@@ -23,6 +24,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
