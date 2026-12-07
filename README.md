@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0070-climbing-stairs) |
+| [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -36,11 +37,13 @@
 | [0125-valid-palindrome](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
+| [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MuskanTomar-dev/DSA-Journey/tree/master/2011-final-value-of-variable-after-performing-operations) |
